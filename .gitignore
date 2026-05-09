@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据目录（包含视频、转录、索引等）
+data/
+
+# 模型目录（大文件，不应提交）
+models/
+
+# FFmpeg 本地安装（用户应自行安装）
+ffmpeg/
+
+# 虚拟环境
+venv/
+.env
+
+# 测试文件（可选，可删除）
+check_index.py
+test_scenes.py
+
+# Streamlit 缓存
+.streamlit/
+
+# 日志文件
+*.log
+
+# 操作系统文件
+.DS_Store
+Thumbs.db

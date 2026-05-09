@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  rag-video-qa:
+    build: .
+    container_name: rag-video-qa
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    environment:
+      - TRANSFORMERS_CACHE=/app/models
+      - WHISPER_CACHE_DIR=/app/models
+    restart: unless-stopped
